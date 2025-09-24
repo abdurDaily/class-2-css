@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.news {
+    width: 350px;
+    background-color: lightblue;
+    font-family: arial;
+    padding: 30px 20px;
+    /* margin: 50px auto; */
+    display: inline-block;
+    margin: 50px auto;
+}
+
+.green {
+    background-color: lightgreen;
+}
+
+
+.yellow {
+    background-color: rgb(226, 226, 49);
+}
